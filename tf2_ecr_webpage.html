@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Fortress 2 ECR Essays</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fbf7ef;
+      --ink: #211b17;
+      --muted: #695f57;
+      --line: #d8c7b4;
+      --accent: #b2452e;
+      --accent-dark: #7d2f22;
+      --panel: #fffdf8;
+      --blue: #315c7d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--accent-dark), var(--blue));
+      color: #fff;
+      padding: 48px 20px 38px;
+      border-bottom: 6px solid #cfa55f;
+    }
+
+    .wrap {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    header p {
+      max-width: 760px;
+      margin: 0;
+      color: #f7eadb;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.05rem;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: rgba(255, 253, 248, 0.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+
+    nav .wrap {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 8px 10px;
+      border-radius: 6px;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      background: #f1e2cf;
+      outline: none;
+    }
+
+    main {
+      padding: 34px 0 60px;
+    }
+
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: clamp(22px, 4vw, 44px);
+      margin-bottom: 32px;
+      box-shadow: 0 18px 40px rgba(62, 43, 27, 0.08);
+    }
+
+    article h2 {
+      margin: 0 0 22px;
+      color: var(--accent-dark);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: clamp(1.6rem, 4vw, 2.35rem);
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+
+    article h3 {
+      margin: 34px 0 12px;
+      color: var(--blue);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.25rem;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 18px;
+      font-size: 1.08rem;
+    }
+
+    .essay p {
+      text-indent: 2em;
+    }
+
+    .essay p:first-of-type {
+      text-indent: 0;
+    }
+
+    .works-cited {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 2px solid var(--line);
+    }
+
+    .works-cited p {
+      padding-left: 2em;
+      text-indent: -2em;
+      font-size: 1rem;
+    }
+
+    a {
+      color: var(--accent-dark);
+      overflow-wrap: anywhere;
+    }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 12px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 24px 0 40px;
+      color: var(--muted);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    @media (max-width: 680px) {
+      nav .wrap {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      nav a {
+        display: block;
+        padding: 9px 0;
+      }
+
+      .essay p {
+        text-indent: 0;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      header,
+      nav,
+      footer,
+      .top-link {
+        display: none;
+      }
+
+      main {
+        padding: 0;
+      }
+
+      .wrap {
+        width: 100%;
+      }
+
+      article {
+        border: 0;
+        box-shadow: none;
+        page-break-after: always;
+      }
+
+      a {
+        color: #000;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <h1>Team Fortress 2 ECR Essays</h1>
+      <p>Two extended constructed response essays with MLA-style citations, formatted as a clean webpage for reading or printing.</p>
+    </div>
+  </header>
+
+  <nav aria-label="Essay navigation">
+    <div class="wrap">
+      <a href="#best-game">TF2 as the Best Game</a>
+      <a href="#bad-game">TF2 as a Burnt-Out Game</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <article id="best-game" class="essay">
+      <h2>Why Team Fortress 2 Is the Best Video Game of All Time</h2>
+
+      <p>Team Fortress 2 can be considered the best video game of all time because it combines excellent gameplay, unforgettable artistic design, and long-lasting community support better than almost any other game. While many video games are popular for a short time and then disappear, Team Fortress 2 has remained relevant since its release in 2007. The game is not just another first-person shooter; it is a carefully designed team-based experience where every class has a purpose, every match feels different, and every character has a memorable identity. Team Fortress 2 is the best video game of all time because of its balanced class-based gameplay, its timeless visual and character design, and its lasting popularity through updates, accessibility, and community involvement.</p>
+
+      <p>First, Team Fortress 2 is outstanding because its class-based gameplay creates strategy, teamwork, and variety. Instead of giving every player the same role, the game offers nine distinct classes, including the Scout, Soldier, Pyro, Demoman, Heavy, Engineer, Medic, Sniper, and Spy. Each class has a different job, which means players must cooperate instead of simply trying to get the most eliminations. GameSpot explains that the game's simple objectives, such as capturing points, moving a cart, or stealing a briefcase, become interesting because of "the interplay between the nine playable classes" (Watters). This matters because Team Fortress 2 is easy to understand but difficult to master. A new player can quickly learn that Medics heal teammates or Engineers build sentries, but skilled players can spend years improving movement, timing, positioning, and teamwork. The variety of classes also keeps the game from becoming repetitive. One match might depend on a Spy breaking through enemy defenses, while another might be won because a Medic times an UberCharge perfectly. This balance between simplicity and depth is one of the strongest reasons Team Fortress 2 deserves to be called the greatest game of all time.</p>
+
+      <p>Second, Team Fortress 2 has a visual style and personality that make it timeless. Many realistic games look impressive when they release, but they often become outdated as graphics technology improves. Team Fortress 2 avoids this problem by using a bold cartoon-inspired style instead of trying to look like real life. Valve's own technical paper, "Illustrative Rendering in Team Fortress 2," explains that the game's art style was inspired by early twentieth-century commercial illustration and was designed so players could quickly read the scene and identify characters during gameplay (Mitchell, Francke, and Eng). This means the art is not just decoration; it supports the actual game. The characters have strong silhouettes, clear colors, and exaggerated designs, allowing players to recognize threats instantly. For example, the Heavy's large body, the Spy's slim shape, and the Scout's small frame all communicate information before a player even thinks about weapons or abilities. The game's humor also adds to its identity. The characters are not plain soldiers; they are exaggerated personalities with memorable voices, animations, and attitudes. Because of this, Team Fortress 2 feels alive in a way many shooters do not. Its art and comedy make it recognizable, readable, and emotionally memorable, which helps explain why it has lasted for so long.</p>
+
+      <p>Third, Team Fortress 2 is the best because it has survived for an unusually long time through updates, free access, and a strong community. Many multiplayer games lose their audience quickly, especially when newer games compete for attention. However, Team Fortress 2 has remained active for nearly two decades. GameSpot noted in 2014 that the game was still strong years after release because of updates and a creative community (Watters). Valve also made the game free-to-play during the Uber Update in 2011, which allowed far more players to join without paying upfront ("Uber Update"). This decision helped make the game more accessible and expanded its audience. The Steam store page continues to list Team Fortress 2 as a free-to-play game with a very large number of user reviews, showing that players are still discovering and discussing it many years after its original release ("Team Fortress 2 on Steam"). In addition, the game's item system, community maps, cosmetics, and player-created content have helped keep it fresh. Even when players are not competing seriously, they can trade, customize characters, play community servers, or enjoy unusual game modes. Team Fortress 2 is not only a game people play; it is a platform where players create memories, jokes, strategies, and communities.</p>
+
+      <p>In conclusion, Team Fortress 2 stands above other video games because it succeeds in the most important areas a game can: gameplay, style, and longevity. If the question is which video game has offered the best overall experience across many years, Team Fortress 2 is the strongest answer. Its class-based design makes every match strategic and varied, its artistic direction gives it a timeless identity, and its updates, free-to-play model, and community have kept it alive long after most games from 2007 faded away. Team Fortress 2 proves that the best game is not simply the one with the newest graphics or the biggest budget. The best game is one that remains fun, recognizable, and meaningful for generations of players. For those reasons, Team Fortress 2 deserves to be considered the best video game of all time.</p>
+
+      <section class="works-cited" aria-labelledby="best-works-cited">
+        <h3 id="best-works-cited">Works Cited</h3>
+        <p>Mitchell, Jason, Moby Francke, and Dhabih Eng. "Illustrative Rendering in Team Fortress 2." Valve, 2007, <a href="https://cdn.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf">https://cdn.steamstatic.com/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf</a>.</p>
+        <p>"Team Fortress 2 on Steam." Steam, Valve, <a href="https://store.steampowered.com/app/440/Team_Fortress_2/">https://store.steampowered.com/app/440/Team_Fortress_2/</a>.</p>
+        <p>"Uber Update." Official Team Fortress Wiki, Valve, <a href="https://wiki.teamfortress.com/wiki/%C3%9Cber_Update">https://wiki.teamfortress.com/wiki/%C3%9Cber_Update</a>.</p>
+        <p>Watters, Chris. "Team Fortress 2 Review." GameSpot, 30 Jan. 2014, <a href="https://www.gamespot.com/reviews/team-fortress-2-review/1900-6415650/">https://www.gamespot.com/reviews/team-fortress-2-review/1900-6415650/</a>.</p>
+      </section>
+
+      <a class="top-link" href="#top">Back to top</a>
+    </article>
+
+    <article id="bad-game" class="essay">
+      <h2>Why Team Fortress 2 Is a Burnt-Out Game and Why Players Should Choose Something Else</h2>
+
+      <p>Team Fortress 2 may be remembered as one of the most influential multiplayer shooters ever made, but it is no longer the best game for most players to spend their time on today. A game can be historically important and still be a poor choice in the present. Team Fortress 2 was released in 2007, and while its class-based gameplay, humor, and art style once made it stand out, the modern experience is weighed down by age, long-running technical problems, community frustration, and stronger competition from newer games. Players should consider playing something else because Team Fortress 2 is outdated, has suffered from serious bot and support issues, and no longer compares well to newer multiplayer shooters that offer more reliable service, clearer progression, and more active development.</p>
+
+      <p>First, Team Fortress 2 feels burnt out because it is an old game trying to survive in a multiplayer world that has moved far beyond it. The game still has a clever foundation, but that foundation was built for a different time. GameSpot's 2014 review praised Team Fortress 2 for holding up years after release, explaining that its simple objectives became interesting because of the interaction between the nine classes (Watters). However, that praise also shows the problem: even one of the strongest defenses of the game is now more than a decade old. What felt impressive in 2014 can feel limited today, especially when players are used to modern matchmaking, cleaner interfaces, stronger onboarding, battle passes, ranked systems, improved anti-cheat tools, and more frequent content updates. Team Fortress 2 still asks new players to enter a crowded, confusing environment where many opponents already know years of tricks, maps, weapons, and movement techniques. Instead of feeling welcoming, the game can feel like a museum piece that expects new players to teach themselves. A game that depends so much on nostalgia and veteran knowledge is not the best recommendation for someone looking for a fresh, polished multiplayer experience.</p>
+
+      <p>Second, Team Fortress 2 has earned criticism because of its long-running bot problem and the damage that problem caused to player trust. In 2024, GameSpot reported that thousands of negative Steam reviews were posted as players protested the game's bot issues, causing the game's recent Steam review rating to fall sharply (Wright). PCGamesN also reported that Team Fortress 2 dropped to "Mostly Negative" recent Steam reviews for the first time as players pushed Valve to address aimbots and other disruptions (Willetts, "Team Fortress 2 Drops"). This matters because a multiplayer game depends on trust. Players need to believe that matches will be fair, that servers will be playable, and that the developer will respond when the experience is being damaged. When bots, cheaters, or automated accounts can ruin matches, the core promise of a team-based shooter breaks down. Instead of focusing on teamwork, players are forced to worry about whether the match itself is legitimate. Even if Valve later banned many disruptive accounts and made improvements, the damage to the game's reputation remains. A player choosing what to play today should not have to gamble on whether the official servers will provide a fair experience.</p>
+
+      <p>Third, Team Fortress 2 is a bad choice compared with newer multiplayer shooters because its updates and support often feel reactive instead of ambitious. Valve did release important technical improvements, including a 64-bit update in April 2024, and PCGamesN described that update as a major step for performance on modern systems (Willetts, "New TF2 Update"). However, a basic modernization update arriving almost seventeen years after release is not proof that the game is thriving; it is proof that the game had fallen behind. The Official Team Fortress Wiki notes that after the April 18, 2024 patch, computers running macOS no longer had a working game executable, and macOS was removed from the Steam store requirements section in June 2024 ("Patches"). That is another sign of an aging product: some players gained performance improvements while others lost official access. Seasonal updates have added maps, cosmetics, taunts, and effects, such as the Summer 2024 Update, but those additions do not solve the deeper issue that the game has not consistently felt like a fully prioritized modern live-service shooter ("Summer 2024 Update"). Newer games may not be perfect, but they are more likely to have current design standards, active ranked support, clearer reporting tools, and developer communication built around today's multiplayer expectations.</p>
+
+      <p>The strongest reason to play something else is that Team Fortress 2 often demands too much patience for too little reward. Supporters may argue that its humor, class design, and community servers still make it special. That is true to a point, but special does not always mean worth recommending. The Steam page still presents Team Fortress 2 as a free-to-play game with a large review history, which shows that it remains visible and accessible ("Team Fortress 2 on Steam"). Yet free access does not automatically make a game a good use of time. A frustrating free game can still waste hours that could be spent on a more stable and actively supported experience. New players may face confusing weapon unlocks, old systems, uneven match quality, veteran-heavy lobbies, and community spaces that vary widely in quality. The game's best moments still exist, but they are surrounded by enough problems that recommending it without warning would be dishonest. If someone wants a modern multiplayer shooter, they should choose a game with stronger current support, better protection against cheating, and a clearer path for new players.</p>
+
+      <p>In conclusion, Team Fortress 2 should be respected as an important game, but it should not be treated as the best choice for players today. If the question is whether Team Fortress 2 is still worth choosing over newer multiplayer games, the answer is no for most people. It is burnt out because it is outdated, damaged by years of bot and cheating problems, and weaker than newer shooters in support, polish, and reliability. Its class system and personality once made it legendary, but legends can still age badly. Players who value smooth matchmaking, active development, fair matches, and modern design should play something else instead of forcing themselves to accept the problems of Team Fortress 2.</p>
+
+      <section class="works-cited" aria-labelledby="bad-works-cited">
+        <h3 id="bad-works-cited">Works Cited</h3>
+        <p>"Patches." <em>Official Team Fortress Wiki</em>, Valve, <a href="https://wiki.teamfortress.com/wiki/Patches">https://wiki.teamfortress.com/wiki/Patches</a>.</p>
+        <p>"Summer 2024 Update." <em>Official Team Fortress Wiki</em>, Valve, <a href="https://wiki.teamfortress.com/wiki/Summer_2024_Update">https://wiki.teamfortress.com/wiki/Summer_2024_Update</a>.</p>
+        <p>"Team Fortress 2 on Steam." <em>Steam</em>, Valve, <a href="https://store.steampowered.com/app/440/Team_Fortress_2/">https://store.steampowered.com/app/440/Team_Fortress_2/</a>.</p>
+        <p>Watters, Chris. "Team Fortress 2 Review." <em>GameSpot</em>, 30 Jan. 2014, <a href="https://www.gamespot.com/reviews/team-fortress-2-review/1900-6415650/">https://www.gamespot.com/reviews/team-fortress-2-review/1900-6415650/</a>.</p>
+        <p>Willetts, Samuel. "New TF2 Update Boosts Your Frame Rate and Stops Antivirus Issues." <em>PCGamesN</em>, 19 Apr. 2024, <a href="https://www.pcgamesn.com/team-fortress-2/update-64-bit">https://www.pcgamesn.com/team-fortress-2/update-64-bit</a>.</p>
+        <p>Willetts, Samuel. "Team Fortress 2 Drops to 'Mostly Negative' on Steam for the First Time." <em>PCGamesN</em>, <a href="https://www.pcgamesn.com/team-fortress-2/steam-reviews">https://www.pcgamesn.com/team-fortress-2/steam-reviews</a>.</p>
+        <p>Wright, Steve. "Team Fortress 2 Hit With Thousands Of Negative Steam Reviews Protesting Bot Issues." <em>GameSpot</em>, 4 June 2024, <a href="https://www.gamespot.com/articles/team-fortress-2-hit-with-thousands-of-negative-steam-reviews-protesting-bot-issues/1100-6523926/">https://www.gamespot.com/articles/team-fortress-2-hit-with-thousands-of-negative-steam-reviews-protesting-bot-issues/1100-6523926/</a>.</p>
+      </section>
+
+      <a class="top-link" href="#top">Back to top</a>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">Local webpage generated from the two Team Fortress 2 ECR Markdown files.</div>
+  </footer>
+</body>
+</html>
